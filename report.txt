@@ -1,0 +1,4 @@
+built 2026-12-19 06:45 UTC
+channels with listings: 1404
+programmes: 58305
+size: 15073075 bytes, 1873382 gzipped
